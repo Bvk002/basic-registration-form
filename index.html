@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Course Registration Form</h1>
+    <hr>
+    <h2>Personal Details</h2>
+    <form action="">
+        <table>
+            <tr>
+                <td><label for="firstName">First Name</label></td>
+                <td><input type="text" id="firstName" name="firstName" placeholder="Ex: Bellam" ></td>
+            </tr>
+            <tr>
+                <td><label for="middleName">Middle Name</label></td>
+                <td><input type="text" id="middleName" name="middleName" placeholder="Ex: Venkat" ></td>
+            </tr>
+            <tr>
+                <td><label for="Surname">SurName</label></td>
+                <td><input type="text" id="lastName" name="lastName" placeholder="Ex: Kalyan"></td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="mobile">Mobile number</label>
+                </td>
+                <td><input type="tel" id="mobile" name="mobile" placeholder="Ex: 9878970987"></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td><input type="email" id="email" name="email" placeholder="venkat@gmail.com"></td>
+            </tr>
+            <tr>
+                <td><label for="password">Password</label></td>
+                <td><input type="password" id="password" name="password" placeholder="min 5 characters"></td>
+            </tr>
+            <tr>
+                <td><label for="password">Confirm Password</label></td>
+                <td><input type="password" id="password" name="password" placeholder="min 5 characters"></td>
+            </tr>
+            <tr>
+                <td><label for="dob">DOB</label></td>
+                <td><input type="date" id="dob" name="dob"></td>
+            </tr>
+            <tr>
+                <td><label for="gender">Gender</label></td>
+                
+            </tr>
+        </table>
+        <label for="gender">Gender</label>&nbsp;&nbsp;
+        <input type="radio" id="male" name="gender"><label for="male">MALE</label></td>&nbsp;
+        <input type="radio" id="female" name="gender"><label for="female">FEMALE</label>&nbsp;
+        <input type="radio" id="others" name="gender"><label for="others">Others</label>
+        <table>
+            <tr>
+                <td><label for="select">Select Country</label></td>
+                <td>
+                    <select name="" id="">
+                        <option value="india">INDIA</option>
+                        <option value="canada">CANADA</option>
+                        <option value="russia">RUSSIA</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="upload">Upload Picture</label></td>
+                <td><input type="file" id="file"></td>
+            </tr>
+            <tr>
+                <td><input type="reset"></td>
+            </tr>
+        </table>
+        <h2>Course Details</h2>
+        <table>
+            <tr>
+                <td><label for="course">Select Course</label></td>
+            </tr>
+                <td><select name="" id="course">
+                    <option value="Java">Java Full Stack</option>
+                    <option value="python">Python Full Stack</option>
+                    <option value="mern">Mern Stack</option>
+                    <option value="mean">Mean Stack</option>
+                </select></td>
+            <tr>
+                <td><label for="delivery">Delivery Mode</label></td>
+                <td><input type="checkbox" id="online" name="delivery"></td>
+                <td><label for="online">ONLINE</label></td>
+                <td><input type="checkbox" id="offline" name="delivery"></td>
+                <td><label for="offline">OFFLINE</label></td>
+            </tr>
+            <tr>
+                <td><label for="comments">Comments</label></td>
+            </tr>                
+            
+        </table>
+        <td><textarea name="comment" id="comment" placeholder="Enter your comments here...."></textarea></td>
+    </form>
+</body>
+</html>
